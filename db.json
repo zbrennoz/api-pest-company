@@ -98,7 +98,7 @@
       "preco": 159.90,
       "avaliacao": 3,
       "ativo": true,
-      "imagem": "/images/products/cama.png",
+      "imagem": "/images/products/cama.jpeg",
       "categoriaIds": [4, 8]
     },
     {
@@ -134,7 +134,7 @@
       "preco": 74.90,
       "avaliacao": 4,
       "ativo": true,
-      "imagem": "/images/products/escova.png",
+      "imagem": "/images/products/escova.jpeg",
       "categoriaIds": [3, 4, 8]
     },
     {
@@ -160,8 +160,19 @@
       "ativo": true,
       "imagem": "/images/products/gaiola.jpeg",
       "categoriaIds": [5, 8]
-    }
-
+    },
     
+    {
+  "id": 9,
+  "nome": "Comedouro de Cerâmica com Suporte de Madeira",
+  "descricaoCurta": "Comedouro elevado, elegante e fácil de limpar.",
+  "descricaoLonga": "Comedouro de cerâmica com suporte de madeira que mantém a tigela elevada e estável, ajudando na postura durante a alimentação. Design moderno que combina com qualquer ambiente e superfície lisa, fácil de higienizar.",
+  "precoOriginal": 129.90,
+  "preco": 99.90,
+  "avaliacao": 5,
+  "ativo": true,
+  "imagem": "/images/products/pote.jpeg",
+  "categoriaIds": [1, 3]
+}    
   ]
 }
