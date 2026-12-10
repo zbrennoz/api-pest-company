@@ -146,7 +146,7 @@
       "preco": 259.90,
       "avaliacao": 5,
       "ativo": true,
-      "imagem": "/images/products/",
+      "imagem": "/images/products/aquario.jpeg",
       "categoriaIds": [6, 8]
     },
     {
@@ -158,8 +158,10 @@
       "preco": 189.90,
       "avaliacao": 5,
       "ativo": true,
-      "imagem": "/images/products/",
+      "imagem": "/images/products/gaiola.jpeg",
       "categoriaIds": [5, 8]
     }
+
+    
   ]
 }
